@@ -1,0 +1,52 @@
+
+*{
+    font-family: sans-serif;
+}
+body{
+    background-image: url("pexels-suzyhazelwood-1629236(1).jpg");
+}
+#header{
+    border: 7px solid rgb(13, 153, 213);
+    background-color: rgb(56, 70, 158);
+    width: 700px;
+    height: 550px;
+    text-align: center;
+    margin:20px auto;
+    padding: 20px;
+}
+#input{
+    padding: 10px;
+}
+h1{
+    color: white;
+    padding-top: 20px;
+    font-size: 40px;
+}
+p{
+    color: white;
+    /* text-align: center; */
+    margin-top: -17px;
+    margin-left: 80px;
+    margin-right: 80px;
+}
+input{
+    /* display: block; */
+    margin: 20px auto;
+    color: rgb(13, 153, 213);
+    border-top-style: none;
+    background-color: transparent;
+    border-right: none;
+    border-left: none;
+    border-color: rgb(13, 153, 213);
+    width: 600px;
+    padding-bottom: 5px;
+    margin-bottom: 40px;
+}
+button{
+    color: white;
+    background-color: transparent;
+    border: 3px solid white;
+    padding: 10px 30px 10px 30px;
+    margin-top: 10px;
+    font-size: 20px;
+}
